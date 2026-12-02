@@ -74,7 +74,7 @@ selectionSort($students,'name');
 	</style>
 </head>
 <body>
-	<h2>Sorted Student Records by Name</h2>
+	<h2>Sorted Student Records by Name (1AY24CS146)</h2> <!-- Added usn for customized output -->
 	<table>
 		<thead>
 			<tr>
