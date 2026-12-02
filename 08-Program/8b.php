@@ -51,16 +51,26 @@ selectionSort($students,'name');
 	<meta charset="UTF-8">
 	<title>Sorted Student Records</title>
 	<style>
-		body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #f0f2f5;
+		body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5;
 			color: #333; margin: 0; padding: 20px; }
 		h2 { text-align: center; color: #4A90E2; margin-bottom: 20px; }
 		table { width: 100%; border-collapse: collapse; background-color: #fff;
 			border-radius: 10px; overflow: hidden;
-			box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+			box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin: 0 auto;}
 		th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #ddd; }
-		th { background-color: #4A90E2; color: white; text-transform: uppercase; }
-		td { font-size: 0.9em; color: #555; }
+		th { background-color: #4A90E2; color: white; text-transform: uppercase; letter-spacing: 0.03em;}
+		tr { transition: background-color 0.3s ease; }
 		tr:hover { background-color: #f1f1f1; }
+		td { font-size: 0.9em; color: #555; }
+		@media (max-width: 768px)
+		{
+			table,th,td { display: block; width: 100%; }
+			th,td { box-sizing: border-box; }
+			tr { margin-bottom: 15px; display: block; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); }
+			th { position: absolute; top: -9999px; left: -9999px; }
+			td { border: none; position: relative; padding-left: 50%; text-align: right; }
+			td:before { content: attr(data-label); position: absolute; left: 0; width: 50%; padding-left: 15px; font-weight: bold; text-align: left; text-transform: uppercase; color: #4A90E2; }
+		}
 	</style>
 </head>
 <body>
