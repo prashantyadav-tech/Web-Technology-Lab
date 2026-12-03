@@ -62,7 +62,7 @@ selectionSort($students,'name');
 		tr { transition: background-color 0.3s ease; }
 		tr:hover { background-color: #f1f1f1; }
 		td { font-size: 0.9em; color: #555; }
-		@media (max-width: 768px)
+		@media (max-width: 768px)  <!-- From manual -->
 		{
 			table,th,td { display: block; width: 100%; }
 			th,td { box-sizing: border-box; }
