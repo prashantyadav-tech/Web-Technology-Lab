@@ -1,0 +1,25 @@
+//To be run in MySQL before executing 8b
+
+CREATE DATABASE IF NOT EXISTS students;
+USE students;
+
+CREATE TABLE IF NOT EXISTS students (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(100) NOT NULL,
+ usn VARCHAR(20) NOT NULL,
+ branch VARCHAR(20) NOT NULL,
+ email VARCHAR(100),
+ address VARCHAR(100)
+);
+
+INSERT INTO students (name, usn, branch, email, address) VALUES
+('Braham Kumar', '1ME21CS001', 'DS', 'braham@gmail.com', 'Nepal'),
+('Aman Kumar', '1ME21CS002', 'CSE', 'aman@gmail.com', 'Chennai'),
+('Sunil Kumar', '1ME21CS003', 'CIVIL', 'sunil@gmail.com', 'Delhi, India'),
+('Shubham Kumar', '1ME21CS004', 'CSE', 'shubham@gmail.com', 'Ghaziabad'),
+('Bikash Kumar Singh', '1ME21CS005', 'CSE', 'bikash@gmail.com', 'Mumbai, India'),
+('Shaoib Akhtar', '1ME21CS006', 'AI&ML', 'shoaib@gmail.com', 'Patna, India'),
+('Shiv Kumar Yadav', '1ME21CS007', 'ECE', 'shiv@gmail.com', 'Lucknow'),
+('Arun Kumar', '1ME21CS008', 'CSE', 'arun@gmail.com', 'Bhopal'),
+('Dipesh Kumar Mandal', '1ME21CS009', 'ISE', 'dipesh@gmail.com', 'Indore'),
+('Shyam Kumar Singh', '1ME21CS010', 'ME', 'shyam@gmail.com', 'Pune');
