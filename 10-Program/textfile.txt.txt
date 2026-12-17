@@ -1,0 +1,3 @@
+Hello from textfile.txt!
+This text was loaded from the server using an Ajax request.
+The page was not reloaded.
