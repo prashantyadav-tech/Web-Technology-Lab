@@ -152,33 +152,25 @@
           });
       });
 
-      $("#parse-json-btn").on("click", function () {
-        $.get("data.json")
-          .done(function (data) {
+      $('#parse-json-btn').on('click', function () {
+        $.get('data.json',null,null, 'text')
+          .done(function (text) {
             try
             {
-              let jsonData;
-              if (typeof data === "string")
-              {
-                jsonData = JSON.parse(data);
-              }
-              else
-              {
-                jsonData = data;
-              }
-              $("#output").text(JSON.stringify(jsonData, null, 2));
+              var obj = $.parseJSON(text);
+              $('#output').text('Name     : ' + obj.name + '\n' +
+          		                  'USN      : ' + obj.usn + '\n' +
+          		                  'Branch   : ' + obj.branch + '\n' +
+          		                  'Semester : ' + obj.semester + '\n' +
+          		                  'Subjects : ' + obj.subjects.join(', '));
             }
             catch (e)
             {
-              $("#output").text("Error parsing JSON: " + e.message);
+	              $('#output').text('Error parsing JSON: ' + e.message);
             }
           })
-          .fail(function () {
-            $("#output").text("Error loading JSON file.");
-          })
-          .always(function () {
-            showOutput("parse-json");
-          });
+          .fail(function () { $('#output').text('Error loading JSON file.'); })
+          .always(function () { showOutput('parse-json'); });
       });
     </script>
   </body>
